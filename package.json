@@ -34,7 +34,7 @@
     "@mui/material": "^5.15.20",
     "dompurify": "^3.1.5",
     "highlight.js": "^11.11.1",
-    "mammoth": "^1.12.0",
+    "mammoth": "^1.12.3",
     "markdown-it": "^14.1.0",
     "mermaid": "^11.4.1",
     "word-extractor": "^1.0.4",
